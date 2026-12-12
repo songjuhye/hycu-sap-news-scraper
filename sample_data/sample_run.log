@@ -1,0 +1,21 @@
+2026-11-26 09:51:20,521 [INFO] news_scraper.crawler: 샘플 피드 사용: sample_data/sap_news_feed_sample.xml
+2026-11-26 09:51:20,530 [INFO] news_scraper: 수집된 기사 14건
+2026-11-26 09:51:20,542 [INFO] news_scraper: 신규 기사 14건
+2026-11-26 09:51:20,555 [INFO] news_scraper:   신규 [기업 활용 사례] 기사: 4건
+2026-11-26 09:51:20,555 [INFO] news_scraper:   신규 [AI·업무 자동화] 기사: 9건
+2026-11-26 09:51:20,555 [INFO] news_scraper:   신규 [성과·효과] 기사: 1건
+2026-11-26 09:51:20,556 [INFO] news_scraper:   [주간 동향] 기업 활용 사례: 최근7일=3 이전7일=0 변화=N/A 급증=True
+2026-11-26 09:51:20,556 [INFO] news_scraper:   [주간 동향] AI·업무 자동화: 최근7일=6 이전7일=2 변화=+200.0% 급증=True
+2026-11-26 09:51:20,556 [INFO] news_scraper:   [주간 동향] 성과·효과: 최근7일=1 이전7일=0 변화=N/A 급증=False
+2026-11-26 09:51:20,732 [INFO] news_scraper.notifier: [DRY-RUN] 메일을 파일로 저장: output/email_20261126_095120.eml (미리보기: output/email_preview.html)
+2026-11-26 09:51:20,732 [INFO] news_scraper: 메일 제목: [news-scraper] 2026-11-24 SAP 뉴스 관심 주제: 기업 활용 사례 4건 급증, AI·업무 자동화 9건 급증, 성과·효과 1건
+2026-11-26 09:51:21,559 [INFO] news_scraper.crawler: 샘플 피드 사용: sample_data/sap_news_feed_sample.xml
+2026-11-26 09:51:21,567 [INFO] news_scraper: 수집된 기사 14건
+2026-11-26 09:51:21,569 [INFO] news_scraper: 신규 기사 0건
+2026-11-26 09:51:21,570 [INFO] news_scraper:   신규 [기업 활용 사례] 기사: 0건
+2026-11-26 09:51:21,570 [INFO] news_scraper:   신규 [AI·업무 자동화] 기사: 0건
+2026-11-26 09:51:21,570 [INFO] news_scraper:   신규 [성과·효과] 기사: 0건
+2026-11-26 09:51:21,570 [INFO] news_scraper:   [주간 동향] 기업 활용 사례: 최근7일=3 이전7일=0 변화=N/A 급증=True
+2026-11-26 09:51:21,570 [INFO] news_scraper:   [주간 동향] AI·업무 자동화: 최근7일=6 이전7일=2 변화=+200.0% 급증=True
+2026-11-26 09:51:21,570 [INFO] news_scraper:   [주간 동향] 성과·효과: 최근7일=1 이전7일=0 변화=N/A 급증=False
+2026-11-26 09:51:21,571 [INFO] news_scraper: 관심 주제에 해당하는 새 기사가 없어 메일을 보내지 않습니다.

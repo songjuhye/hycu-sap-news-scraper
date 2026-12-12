@@ -1,0 +1,70 @@
+{
+  "project_name": "news-scraper",
+  "source": {
+    "name": "SAP News Center",
+    "rss_url": "https://news.sap.com/feed/",
+    "html_url": "https://news.sap.com/",
+    "timeout_sec": 15,
+    "max_retries": 3
+  },
+  "topics": {
+    "customer_case": {
+      "label": "기업 활용 사례",
+      "question": "어느 기업이 어떤 문제를 해결하려고 무엇을 도입했나?",
+      "color": "#2E9E6B",
+      "fields": ["title", "summary", "categories", "content"],
+      "patterns": [
+        "customer stor(y|ies)", "customer spotlight", "\\bimplement(ed|s)\\b",
+        "\\bwent live\\b", "\\bgo(es)?[- ]live\\b", "\\broll(ed|s)?[- ]?out\\b", "\\bturns to\\b", "\\bselects\\b"
+      ],
+      "categories": ["Customers"]
+    },
+    "ai_automation": {
+      "label": "AI·업무 자동화",
+      "question": "AI가 구체적으로 어떤 일을 돕나? 발표 단계인가, 실제 사용 중인가?",
+      "color": "#2A6FDB",
+      "fields": ["title", "summary", "categories"],
+      "patterns": [
+        "artificial intelligence", "business AI", "generative AI", "\\bAI agents?\\b", "\\bJoule\\b",
+        "\\bautomat(ion|e|ed|es|ing)\\b", "\\bAI\\b"
+      ],
+      "case_sensitive_patterns": ["\\bAI\\b"],
+      "categories": ["Artificial Intelligence", "Business AI"]
+    },
+    "outcome": {
+      "label": "성과·효과",
+      "question": "도입 후 처리 시간, 비용, 정확도 등에 어떤 변화가 있었나?",
+      "color": "#E07B24",
+      "fields": ["title", "summary", "content"],
+      "patterns": [
+        "\\breduc(ed|es|e|ing|tion)\\b", "time savings?", "\\bproductivity\\b", "\\baccura(cy|te)\\b",
+        "cost savings?", "\\bsav(ed|es|ings)\\b", "\\bfaster\\b", "\\befficien(cy|t)\\b"
+      ]
+    }
+  },
+  "ai_stage": {
+    "in_use": ["\\buses?\\b", "\\busing\\b", "\\bwent live\\b", "\\blive\\b", "in production", "\\bdeployed\\b",
+               "\\brolled out\\b", "\\bhelps?\\b", "\\bpilot\\b", "\\badopted\\b", "\\bmanages\\b"],
+    "announced": ["\\bannounc(e|ed|es|ing)\\b", "\\bintroduc(e|ed|es|ing)\\b", "\\blaunch(ed|es)?\\b", "\\bunveil(ed|s)?\\b",
+                  "\\bwill\\b", "plans? to", "\\bpreview\\b", "\\bto adopt\\b", "\\bexpands collaboration\\b", "\\bcompletes acquisition\\b"]
+  },
+  "translation": {
+    "enabled": true,
+    "backend": "google",
+    "target_lang": "ko"
+  },
+  "analysis": {
+    "window_days": 7,
+    "spike_threshold_pct": 50,
+    "min_count_for_spike": 3
+  },
+  "schedule": {
+    "interval_minutes": 60
+  },
+  "paths": {
+    "db": "data/news_scraper.db",
+    "translation_cache": "data/translations_ko.json",
+    "output_dir": "output",
+    "log_file": "logs/app.log"
+  }
+}

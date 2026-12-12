@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>SAP News Center (SAMPLE SNAPSHOT for testing)</title>
+<link>https://news.sap.com</link>
+<description>Test fixture built from SAP News headlines collected on 2026-11-25. Authors, summaries and body text are shortened test data; quoted figures come from the original articles.</description>
+<item>
+  <title>Less Code, More Context: How AI Is Reshaping the Developer Role</title>
+  <link>https://news.sap.com/2026/11/less-code-more-context-how-ai-is-reshaping-developer-role/</link>
+  <dc:creator><![CDATA[Sarah Kim]]></dc:creator>
+  <pubDate>Tue, 24 Nov 2026 14:00:00 +0000</pubDate>
+  <category><![CDATA[Artificial Intelligence]]></category>
+  <category><![CDATA[Developers]]></category>
+  <category><![CDATA[SAP Business Technology Platform]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250100</guid>
+  <description><![CDATA[Developers are shifting from writing every implementation step to defining business requirements and validating AI-generated outcomes.]]></description>
+</item>
+<item>
+  <title>How the Atlas Copco Group Makes Skills Visible Throughout the Organization</title>
+  <link>https://news.sap.com/2026/11/how-atlas-copco-group-makes-skills-visible-throughout-organization/</link>
+  <dc:creator><![CDATA[Patricia Bueters]]></dc:creator>
+  <pubDate>Tue, 24 Nov 2026 12:15:00 +0000</pubDate>
+  <category><![CDATA[Artificial Intelligence]]></category>
+  <category><![CDATA[Customers]]></category>
+  <category><![CDATA[Human capital management]]></category>
+  <category><![CDATA[SAP SuccessFactors]]></category>
+  <category><![CDATA[TechWolf]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250099</guid>
+  <description><![CDATA[Becoming a skills-enabled organization starts with the way you think about talent.]]></description>
+  <content:encoded><![CDATA[<p>Atlas Copco Group introduced a common skills framework with SAP SuccessFactors and TechWolf. The solution was rolled out in a pilot with about 1,500 staff. Within a few weeks, more than 70% were using the new features. The Group intends to expand the application further.</p>]]></content:encoded>
+</item>
+<item>
+  <title>How SAP Store Certification Turns into Customer Trust for Vertex</title>
+  <link>https://news.sap.com/2026/11/how-sap-store-certification-turns-into-customer-trust-for-vertex/</link>
+  <dc:creator><![CDATA[Daniel Weber]]></dc:creator>
+  <pubDate>Mon, 23 Nov 2026 15:00:00 +0000</pubDate>
+  <category><![CDATA[Partners]]></category>
+  <category><![CDATA[SAP Store]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250098</guid>
+  <description><![CDATA[An indirect tax software company explains how SAP Store certification and visibility build trust with SAP customers.]]></description>
+</item>
+<item>
+  <title>Interview with Sindhu Gangadharan: “I Want People to Say ‘That Idea Started in India’”</title>
+  <link>https://news.sap.com/2026/11/interview-sindhu-gangadharan-sap-labs-india/</link>
+  <dc:creator><![CDATA[Anita Rao]]></dc:creator>
+  <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
+  <category><![CDATA[SAP Labs]]></category>
+  <category><![CDATA[People]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250097</guid>
+  <description><![CDATA[The managing director of SAP Labs India discusses the site’s role in AI product work and its new Innovation Park campus.]]></description>
+</item>
+<item>
+  <title>How SAP and Microsoft Innovate Together to Deliver AI Value for the Enterprise</title>
+  <link>https://news.sap.com/2026/11/how-sap-microsoft-innovate-deliver-ai-value-enterprise/</link>
+  <dc:creator><![CDATA[Thomas Mueller]]></dc:creator>
+  <pubDate>Fri, 20 Nov 2026 16:00:00 +0000</pubDate>
+  <category><![CDATA[Artificial Intelligence]]></category>
+  <category><![CDATA[Joule]]></category>
+  <category><![CDATA[Partners]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250096</guid>
+  <description><![CDATA[Joule Work gains interoperability with Microsoft Work IQ, connecting data, agents and governance across both platforms.]]></description>
+  <content:encoded><![CDATA[<p>SAP and Microsoft connect data, agents and governance across both platforms. Nestlé runs RISE with SAP on Azure and uses Joule Assistants to improve accounts receivable workflows.</p>]]></content:encoded>
+</item>
+<item>
+  <title>From Melbourne to Mexico: How SAP Concur and AI Help the San Francisco 49ers Take Their Game Global</title>
+  <link>https://news.sap.com/2026/11/from-melbourne-to-mexico-sap-concur-ai-san-francisco-49ers/</link>
+  <dc:creator><![CDATA[Chris Miller]]></dc:creator>
+  <pubDate>Fri, 20 Nov 2026 13:00:00 +0000</pubDate>
+  <category><![CDATA[Customers]]></category>
+  <category><![CDATA[SAP Concur]]></category>
+  <category><![CDATA[Sports]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250095</guid>
+  <description><![CDATA[SAP Concur manages travel, expenses and vendor payments for the team’s international games.]]></description>
+  <content:encoded><![CDATA[<p>The San Francisco 49ers use SAP Concur for travel booking, expense reimbursement and invoices. With SAP Concur, the 49ers have reduced processing times for invoices and expense reports by 32%. Today, 95% of the organization's business travel bookings flow through SAP Concur.</p>]]></content:encoded>
+</item>
+<item>
+  <title>Takeda Turns to SAP S/4HANA to Support Digital Transformation</title>
+  <link>https://news.sap.com/2026/11/takeda-turns-to-sap-s4hana-digital-transformation/</link>
+  <dc:creator><![CDATA[Yuki Tanaka]]></dc:creator>
+  <pubDate>Fri, 20 Nov 2026 10:00:00 +0000</pubDate>
+  <category><![CDATA[Customers]]></category>
+  <category><![CDATA[SAP Cloud ERP]]></category>
+  <category><![CDATA[RISE with SAP]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250094</guid>
+  <description><![CDATA[Takeda is moving from SAP ECC to SAP Cloud ERP through RISE with SAP to simplify processes.]]></description>
+  <content:encoded><![CDATA[<p>Takeda is in the midst of its move from SAP ECC to SAP Cloud ERP through RISE with SAP. The company plans to simplify processes and prepare for AI.</p>]]></content:encoded>
+</item>
+<item>
+  <title>Why Enterprise Architecture Is Becoming Key to Successful AI</title>
+  <link>https://news.sap.com/2026/11/why-enterprise-architecture-key-successful-ai/</link>
+  <dc:creator><![CDATA[Laura Fischer]]></dc:creator>
+  <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
+  <category><![CDATA[Artificial Intelligence]]></category>
+  <category><![CDATA[Enterprise Architecture]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250093</guid>
+  <description><![CDATA[Trusted data, business context, governance and human accountability are needed to turn AI investment into business value.]]></description>
+</item>
+<item>
+  <title>Who Wins the Next Disruption: Five Rules for Creating Supply Chains that Can Take a Hit</title>
+  <link>https://news.sap.com/2026/11/who-wins-next-disruption-five-rules-supply-chains/</link>
+  <dc:creator><![CDATA[Mark Johnson]]></dc:creator>
+  <pubDate>Thu, 19 Nov 2026 11:00:00 +0000</pubDate>
+  <category><![CDATA[Supply Chain]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250092</guid>
+  <description><![CDATA[The goal is not a supply chain that never breaks, but one that can adapt.]]></description>
+</item>
+<item>
+  <title>Thomas Saueressig to Leave SAP Executive Board</title>
+  <link>https://news.sap.com/2026/11/thomas-saueressig-to-leave-sap-executive-board/</link>
+  <dc:creator><![CDATA[SAP News]]></dc:creator>
+  <pubDate>Tue, 17 Nov 2026 07:00:00 +0000</pubDate>
+  <category><![CDATA[Corporate]]></category>
+  <category><![CDATA[Executive Board]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250091</guid>
+  <description><![CDATA[Changes in the SAP SE Executive Board were announced today.]]></description>
+</item>
+<item>
+  <title>SAP Completes Acquisition of TechWolf</title>
+  <link>https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/</link>
+  <dc:creator><![CDATA[SAP News]]></dc:creator>
+  <pubDate>Mon, 16 Nov 2026 07:00:00 +0000</pubDate>
+  <category><![CDATA[Artificial Intelligence]]></category>
+  <category><![CDATA[Human capital management]]></category>
+  <category><![CDATA[TechWolf]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250090</guid>
+  <description><![CDATA[The acquisition strengthens AI-powered skills intelligence in SAP SuccessFactors.]]></description>
+</item>
+<item>
+  <title>SAP and VFC Open Intelligent Fashion Store</title>
+  <link>https://news.sap.com/2026/11/sap-and-vf-corporation-open-intelligent-fashion-store/</link>
+  <dc:creator><![CDATA[SAP News]]></dc:creator>
+  <pubDate>Wed, 11 Nov 2026 09:00:00 +0000</pubDate>
+  <category><![CDATA[Retail]]></category>
+  <category><![CDATA[Artificial Intelligence]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250089</guid>
+  <description><![CDATA[A new store concept shows how AI can support shoppers and store staff.]]></description>
+</item>
+<item>
+  <title>SAP Expands Collaboration with AstraZeneca to Adopt RISE with SAP and Business AI</title>
+  <link>https://news.sap.com/2026/11/sap-expands-collaboration-astrazeneca-rise-with-sap-business-ai/</link>
+  <dc:creator><![CDATA[SAP News]]></dc:creator>
+  <pubDate>Tue, 10 Nov 2026 09:00:00 +0000</pubDate>
+  <category><![CDATA[Customers]]></category>
+  <category><![CDATA[RISE with SAP]]></category>
+  <category><![CDATA[Business AI]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250088</guid>
+  <description><![CDATA[AstraZeneca will move to the cloud with RISE with SAP and adopt SAP Business AI.]]></description>
+</item>
+<item>
+  <title>SAP Recognized as a Leader in the 2026 Gartner Magic Quadrant for Cloud ERP for Service-Centric Enterprises</title>
+  <link>https://news.sap.com/2026/11/sap-a-leader-2026-gartner-magic-quadrant-cloud-erp-service-centric-enterprises/</link>
+  <dc:creator><![CDATA[SAP News]]></dc:creator>
+  <pubDate>Mon, 09 Nov 2026 09:00:00 +0000</pubDate>
+  <category><![CDATA[Analyst Reports]]></category>
+  <category><![CDATA[SAP Cloud ERP]]></category>
+  <guid isPermaLink="false">https://news.sap.com/?p=250087</guid>
+  <description><![CDATA[SAP was named a Leader for its cloud ERP offering for service-centric enterprises.]]></description>
+</item>
+</channel>
+</rss>
